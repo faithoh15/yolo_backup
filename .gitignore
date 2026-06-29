@@ -1,0 +1,13 @@
+# 기본적으로 전부 무시
+*
+
+# 단, 이 파일은 추적
+!.gitignore
+
+# deep_insight 폴더만 허용
+!deep_insight/
+!deep_insight/**
+
+# src 폴더만 허용
+!src/
+!src/**
